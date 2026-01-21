@@ -1,6 +1,6 @@
 ﻿---
 title: "Monitoring and Cost Optimization"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "

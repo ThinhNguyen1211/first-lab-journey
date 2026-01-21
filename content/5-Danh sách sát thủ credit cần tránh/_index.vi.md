@@ -1,6 +1,6 @@
 ﻿---
 title: "Danh sách \"sát thủ\" credit cần tránh"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
@@ -29,37 +29,37 @@ pre: " <b> 5. </b> "
 
 #### 🚨 1. Set up Billing Alerts
 -  Truy cập **Billing and cost management**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/78.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/78.png)
 - Chọn tab **Budgets**
 - Nhấn **Create Budgets**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/79.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/79.png)
 - Chọn **Customize**
 - Chọn **Cost budget**
 - Nhấn **Next**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/80.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/80.png)
 - Nhập **Budget name:** `My-200$-budget`
 - **Period:** Monthly
 - Chọn **Recurring budget**
 - **Budgeting method:** Fixed
 - **Budget amount:** `200.00`
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/81.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/81.png)
 - Chọn **All AWS Services**
 - Chọn **Unblended costs**
 - Nhấn **Next**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/82.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/82.png)
 - Nhấn **Add alert threshold**
 - **Nhập và tạo lần lượt 4 alert**: `12.5`, `25`, `50`, `75`
 - **Nhập Email recipients** cho từng alert
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/83.png)
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/84.png)
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/85.png)
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/86.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/83.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/84.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/85.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/86.png)
 - Kiểm tra **các alert** đã được tạo đầy đủ chưa
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/87.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/87.png)
 - Nhấn **Next**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/88.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/88.png)
 - **Review và nhấn Create Budget**
-![Set-up](/images/5-Danh-s%C3%A1ch-s%C3%A1t-th%E1%BB%A7-credit-c%E1%BA%A7n-tr%C3%A1nh/89.png)
+![Set-up](/images/5-Danh-sách-sát-thủ-credit-cần-tránh/89.png)
 - Xin chúc mừng, vậy là bạn đã tạo **Budget thành công** để tiếp tục sử dụng AWS 1 cách **"an toàn"**
 
 #### 2. Daily Cost Monitoring

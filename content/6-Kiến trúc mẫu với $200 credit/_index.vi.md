@@ -1,6 +1,6 @@
 ---
 title: "Kiến trúc mẫu với $200 credit"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "

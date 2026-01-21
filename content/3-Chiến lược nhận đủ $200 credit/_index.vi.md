@@ -1,6 +1,6 @@
 ---
 title: "Chiến lược nhận đủ $200 credit"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
@@ -28,30 +28,28 @@ pre: " <b> 3. </b> "
 3. Chọn **Gói miễn phí** hoặc **Gói trả phí**
     - Tại bài này, mình sẽ chọn **gói trả phí** để không bị giới hạn và có thể truy cập vào tất cả dịch vụ và tính năng của AWS 
     - Nhấn **Chọn gói trả phí**
+![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/06.png)
 4. Hoàn tất đăng ký với thông tin hợp lệ
-    - Chọn **Cá nhân - cho các dự án riêng của bạn**
     - Nhập các thông tin hợp lệ
     - Chọn ô **Tôi đã đọc và đồng ý với các điều khoản**
     - Nhấn **Đồng ý và tiếp tục**
-![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/06.png)
+![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/07.png)
 5. Hoàn tất **Thông tin thanh toán**
     - Nhập các **Thông tin hợp lệ của thẻ**
     - Nhấn **Xác minh và tiếp tục**
-![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/07.png)
+![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/08.png)
 6. Xác nhận **Số điện thoại** hợp lệ
-    - Chọn **Tin nhắn văn bản** hoặc **Cuộc gọi thoại**
     - Chọn **Mã quốc gia hoặc khu vực**
     - Nhập **Số điện thoại di động** (Bỏ số 0 ở đầu, ví dụ: 945123456)
-    - Nhấn **Gửi SMS** nếu bạn chọn xác thực bằng **Tin nhắn văn bản**
-![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/08.png)
-    - Nhập **Mã xác minh**
-    - Nhấn **Tiếp tục**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/09.png)
+    - Nhấn **Gửi SMS**
+    - Nhập **Mã xác minh**
+    - Nhấn **Gửi**
+![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/10.png)
 7. Hoàn tất đăng ký
     - Chọn gói **Hỗ trợ cơ bản - Miễn phí**
     - Nhấn **Hoàn tất đăng ký**
-![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/10.png)
-    - Nhấn **Truy cập Bảng điều khiển**
+    - Bạn sẽ được **Tự động chuyển hướng** hoặc nhấn [Tại đây](https://console.aws.amazon.com/) để sang trang **Console**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/11.png)
     - Đổi ngôn ngữ sang **English(US)**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/13.png)
@@ -61,6 +59,7 @@ pre: " <b> 3. </b> "
     - **Thời gian:** Ngay lập tức sau khi tạo tài khoản
     - **Kiểm tra:** [AWS Billing Console](https://console.aws.amazon.com/costmanagement/)
     - Chọn mục **Credits** để kiểm tra 100$ credit đã được cộng thành công hay chưa
+    - Nhấn **See complete list of services** để xem các services được credits cover (ngoài các services được liệt kê ở đó những services khác sẽ được charge thẳng vào tài khoản ngân hàng)
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/14.png)
 
 ### Bước 2: Kiếm thêm $100 từ 5 nhiệm vụ

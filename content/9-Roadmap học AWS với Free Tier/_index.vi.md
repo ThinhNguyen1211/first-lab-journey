@@ -1,6 +1,6 @@
 ---
 title: "Roadmap học AWS với Free Tier"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 9
 chapter: false
 pre: " <b> 9. </b> "

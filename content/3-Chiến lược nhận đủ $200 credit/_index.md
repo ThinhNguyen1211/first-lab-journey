@@ -1,6 +1,6 @@
 ﻿---
 title: "Strategy to Get Full $200 Credit"
-date: 2025-10-17T00:00:00Z
+date: 2026-01-21T00:00:00Z
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
@@ -30,7 +30,6 @@ pre: " <b> 3. </b> "
     - Click **Choose Paid Plan**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/06.png)
 4. Complete registration with valid information
-    - Select **Personal - for your own projects**
     - Enter valid information
     - Check the box **I have read and agree to the terms**
     - Click **Agree and continue**
@@ -40,10 +39,9 @@ pre: " <b> 3. </b> "
     - Click **Verify and continue**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/08.png)
 6. Verify **Phone Number**
-    - Select **Text message** or **Voice call**
     - Select **Country or region code**
     - Enter **Mobile phone number** (Remove leading 0, e.g., 945123456)
-    - Click **Send SMS** if you chose **Text message** authentication
+    - Click **Send SMS**
 ![Create-Account](/images/3-chiến-lược-nhận-đủ-200-credit/09.png)
     - Enter **Verification code**
     - Click **Continue**
